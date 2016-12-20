@@ -4,4 +4,4 @@ The lunch side can create a menu, choose day menu,edit a menu, read orders.
 The customer side  can view all menus and order a menu.
 Technical side: the application is using MySQL on my Raspbery server.
 
-[Video]([Video](https://drive.google.com/file/d/0B2CS2MqYFPpZVWZjQWJLU2IzZXc/view?usp=drivesdk))
+[Video](https://drive.google.com/file/d/0B2CS2MqYFPpZVWZjQWJLU2IzZXc/view?usp=drivesdk)
